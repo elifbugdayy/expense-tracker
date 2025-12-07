@@ -162,3 +162,19 @@ PostgreSQL profile for production
 
 This project was built to practice full-stack development, authentication, REST API architecture, state management, and modern UI design.
 It demonstrates clean architecture, secure backend patterns, responsive frontend design, and production-ready workflows.
+## 📸 Screenshots
+
+### 🔐 Login  
+![Login](https://raw.githubusercontent.com/elifbugdayy/expense-tracker/refs/heads/main/Ekran%20g%C3%B6r%C3%BCnt%C3%BCs%C3%BC_7-12-2025_222740_localhost.jpeg)
+
+### 📝 Register  
+![Register](https://raw.githubusercontent.com/elifbugdayy/expense-tracker/refs/heads/main/Ekran%20g%C3%B6r%C3%BCnt%C3%BCs%C3%BC_7-12-2025_222728_localhost.jpeg)
+
+### 📊 Dashboard  
+![Dashboard](https://raw.githubusercontent.com/elifbugdayy/expense-tracker/refs/heads/main/Ekran%20g%C3%B6r%C3%BCnt%C3%BCs%C3%BC_7-12-2025_22268_localhost.jpeg)
+
+### 📂 Categories  
+![Categories](https://raw.githubusercontent.com/elifbugdayy/expense-tracker/refs/heads/main/Ekran%20g%C3%B6r%C3%BCnt%C3%BCs%C3%BC_7-12-2025_222755_localhost.jpeg)
+
+### 💵 Transactions  
+![Transactions](https://raw.githubusercontent.com/elifbugdayy/expense-tracker/refs/heads/main/Ekran%20g%C3%B6r%C3%BCnt%C3%BCs%C3%BC_7-12-2025_222716_localhost.jpeg)
