@@ -12,8 +12,8 @@ export const ReportsPage = () => {
 
   const load = async () => {
     const [mRes, cRes] = await Promise.all([
-      api.get('/api/reports/monthly', { params: { months: 6 } }),
-      api.get('/api/reports/category')
+      api.get('/reports/monthly', { params: { months: 6 } }),
+      api.get('/reports/category')
     ]);
     setMonthly(mRes.data || []);
     setByCategory(cRes.data || []);

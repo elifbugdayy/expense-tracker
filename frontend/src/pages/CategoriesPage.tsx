@@ -10,7 +10,7 @@ export const CategoriesPage = () => {
   const [error, setError] = useState<string | null>(null);
 
   const load = async () => {
-    const res = await api.get('/api/categories');
+    const res = await api.get('/categories');
     setCategories(res.data || []);
   };
 
@@ -22,7 +22,7 @@ export const CategoriesPage = () => {
     e.preventDefault();
     setError(null);
     try {
-      await api.post('/api/categories', { name, type });
+      await api.post('/categories', { name, type });
       setName('');
       await load();
     } catch (err: any) {
@@ -31,7 +31,7 @@ export const CategoriesPage = () => {
   };
 
   const remove = async (id: number) => {
-    await api.delete(`/api/categories/${id}`);
+    await api.delete(`/categories/${id}`);
     await load();
   };
 

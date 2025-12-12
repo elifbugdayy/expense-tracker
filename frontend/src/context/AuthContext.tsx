@@ -1,5 +1,5 @@
-import { createContext, useContext, useEffect, useState } from 'react';
-import { api, setToken } from '../lib/api';
+﻿import { createContext, useContext, useState } from 'react';
+import { api, clearTokens, getAccessToken, setTokens } from '../lib/api';
 import { AuthResponse } from '../types';
 
 type AuthContextType = {
@@ -12,20 +12,22 @@ type AuthContextType = {
 const AuthContext = createContext<AuthContextType | undefined>(undefined);
 
 export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
-  const [token, setAuthToken] = useState<string | null>(() => localStorage.getItem('authToken'));
-
-  useEffect(() => {
-    setToken(token);
-  }, [token]);
+  const [token, setAuthToken] = useState<string | null>(() => getAccessToken());
 
   const handleAuth = async (path: string, email: string, password: string) => {
-    const res = await api.post<AuthResponse>(`/api/auth/${path}`, { email, password });
-    setAuthToken(res.data.accessToken);
+    const res = await api.post<AuthResponse>(`/auth/${path}`, { email, password });
+    const newToken = res.data.accessToken;
+    const newRefresh = res.data.refreshToken;
+    setTokens(newToken, newRefresh);
+    setAuthToken(newToken);
   };
 
   const login = (email: string, password: string) => handleAuth('login', email, password);
   const register = (email: string, password: string) => handleAuth('register', email, password);
-  const logout = () => setAuthToken(null);
+  const logout = () => {
+    setAuthToken(null);
+    clearTokens();
+  };
 
   return (
     <AuthContext.Provider value={{ token, login, register, logout }}>

@@ -18,7 +18,7 @@ export const TransactionsPage = () => {
   });
 
   const loadCategories = async () => {
-    const res = await api.get('/api/categories');
+    const res = await api.get('/categories');
     setCategories(res.data || []);
     if (res.data?.length && form.categoryId === 0) {
       setForm((f) => ({ ...f, categoryId: res.data[0].id }));
@@ -26,7 +26,7 @@ export const TransactionsPage = () => {
   };
 
   const load = async (page = 0) => {
-    const res = await api.get('/api/transactions', {
+    const res = await api.get('/transactions', {
       params: {
         page,
         size: 10,
@@ -47,7 +47,7 @@ export const TransactionsPage = () => {
 
   const submit = async (e: React.FormEvent) => {
     e.preventDefault();
-    await api.post('/api/transactions', {
+    await api.post('/transactions', {
       type: form.type,
       categoryId: Number(form.categoryId),
       amount: Number(form.amount),

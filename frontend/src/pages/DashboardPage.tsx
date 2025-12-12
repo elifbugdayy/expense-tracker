@@ -19,10 +19,10 @@ export const DashboardPage = () => {
     const fetchData = async () => {
       try {
         const [txRes, catRes, monthlyRes, catRepRes] = await Promise.all([
-          api.get('/api/transactions', { params: { page: 0, size: 5, sort: 'transactionDate,desc' } }),
-          api.get('/api/categories'),
-          api.get('/api/reports/monthly', { params: { months: 6 } }),
-          api.get('/api/reports/category')
+          api.get('/transactions', { params: { page: 0, size: 5, sort: 'transactionDate,desc' } }),
+          api.get('/categories'),
+          api.get('/reports/monthly', { params: { months: 6 } }),
+          api.get('/reports/category')
         ]);
         setTransactions(txRes.data.content || txRes.data || []);
         setCategories(catRes.data || []);

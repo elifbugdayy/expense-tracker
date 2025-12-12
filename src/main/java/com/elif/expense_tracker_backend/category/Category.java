@@ -3,6 +3,7 @@ package com.elif.expense_tracker_backend.category;
 import com.elif.expense_tracker_backend.transaction.TransactionType;
 import com.elif.expense_tracker_backend.user.User;
 import com.fasterxml.jackson.annotation.JsonIgnore;
+import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
 import jakarta.persistence.*;
 import lombok.*;
 
@@ -12,6 +13,7 @@ import lombok.*;
 @NoArgsConstructor
 @AllArgsConstructor
 @Entity
+@JsonIgnoreProperties({"hibernateLazyInitializer", "handler"})
 @Table(name = "categories", uniqueConstraints = {
         @UniqueConstraint(columnNames = {"user_id", "name"})
 })
