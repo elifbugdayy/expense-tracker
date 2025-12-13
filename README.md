@@ -127,36 +127,32 @@ Reports
 
 GET /api/reports/monthly?month=YYYY-MM
 
-📸 Screenshots
-🔐 Login
+## 📸 Screenshots
 
+### 🔐 Login
+![Login](screenshots/login.png)  
+Link: [screenshots/login.png](screenshots/login.png)
 
-Link: screenshots/login.png
+### 📊 Dashboard
+![Dashboard](screenshots/dashboard.png)  
+Link: [screenshots/dashboard.png](screenshots/dashboard.png)
 
-📊 Dashboard
+### 💵 Transactions
+![Transactions](screenshots/transactions.png)  
+Link: [screenshots/transactions.png](screenshots/transactions.png)
 
+### 🗂 Categories
+![Categories](screenshots/categories.png)  
+Link: [screenshots/categories.png](screenshots/categories.png)
 
-Link: screenshots/dashboard.png
+### 📈 Reports
+![Reports](screenshots/reports.png)  
+Link: [screenshots/reports.png](screenshots/reports.png)
 
-💵 Transactions
+### 🔁 Recurring Payments
+![Recurring](screenshots/recurring.png)  
+Link: [screenshots/recurring.png](screenshots/recurring.png)
 
-
-Link: screenshots/transactions.png
-
-🗂 Categories
-
-
-Link: screenshots/categories.png
-
-📈 Reports
-
-
-Link: screenshots/reports.png
-
-🔁 Recurring Payments
-
-
-Link: screenshots/recurring.png
 
 🧪 Testing
 
