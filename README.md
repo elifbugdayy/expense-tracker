@@ -1,107 +1,91 @@
-# Expense Tracker — Full-Stack Application  
-A full-stack personal finance management application built with **Spring Boot**, **React**, **TypeScript**, and **Vite**.  
-The system allows users to securely authenticate, manage categories, track income & expenses, generate monthly reports, and visualize spending analytics.
+# Expense Tracker — Full-Stack Application
+
+A production-style full-stack expense tracking system with secure authentication,
+real-time analytics, and recurring payment management.
+
+Built with **Spring Boot**, **React**, **TypeScript**, and **Vite**.
 
 ---
 
 ## 🚀 Features
 
-### 🔐 Authentication  
-- Secure login & registration with **JWT Authentication**  
-- Automatic **access token + refresh token** workflow  
-- Protected API endpoints  
+### 🔐 Authentication
+- Secure login & registration with JWT authentication
+- Access token + refresh token flow
+- Protected API endpoints
 - Role-based access (USER)
 
-### 💸 Transactions  
-- Add, edit, and delete income/expense records  
-- Filter by category, type, and month  
-- Paginated transaction list  
-- Linked to authenticated user  
+### 💸 Transactions
+- Add, edit, and delete income & expense records
+- Filter by category, type, and month
+- Paginated transaction list
+- Linked to authenticated user
 - Server-side validation
 
-### 🗂 Categories  
-- Create custom categories  
-- Default categories provided on first login  
-- Category-based analytics and filtering
+### 🗂 Categories
+- Create custom categories
+- Default categories on first login
+- Category-based analytics & filtering
 
-### 📊 Dashboard  
-- Monthly income/expense summary  
-- Auto-calculated balance  
-- Donut chart: spending by category  
-- Line chart: last 6 months history  
-- Fully dynamic — powered by real backend data
+### 📊 Dashboard
+- Monthly income & expense summary
+- Auto-calculated balance
+- Donut chart: spending by category
+- Line chart: last 6 months history
+- Fully dynamic (real backend data)
 
-### 🔁 Recurring Payments  
-- Add recurring subscriptions (Netflix, rent, etc.)  
-- Auto-calculated next payment date  
-- Monthly forecast
+### 🔁 Recurring Payments
+- Add recurring subscriptions (rent, Netflix, etc.)
+- Auto-calculated next payment date
+- Monthly forecast support
 
-### 📑 Reports  
-- Monthly breakdown  
-- Category totals  
-- Aggregated summary queries from backend  
+### 📑 Reports
+- Monthly breakdown
+- Category totals
+- Aggregated summary queries
 - Optimized SQL for fast performance
 
 ---
 
 ## 🛠 Tech Stack
 
-### **Frontend**
+### Frontend
 - React (TypeScript)
 - Vite
 - Axios
-- Zustand (global state)
-- Tailwind CSS  
-- Recharts (charts & data visualizations)
+- Zustand
+- Tailwind CSS
+- Recharts
 
-### **Backend**
+### Backend
 - Java 17
-- Spring Boot 3  
-- Spring Security (JWT Authentication)
-- Spring Data JPA  
-- H2 Database (in-memory, dev mode)
+- Spring Boot 3
+- Spring Security (JWT)
+- Spring Data JPA
+- H2 Database (dev mode)
 - Maven
 
 ---
 
 ## 📁 Project Structure
 
-expense-tracker/
-│
-├── backend/ # Spring Boot backend
-│ ├── src/main/java/com/... # Business logic
-│ ├── controller/ # REST endpoints
-│ ├── service/ # Services
-│ ├── repository/ # JPA Repos
-│ ├── security/ # JWT, filters, config
-│ └── resources/
-│ └── application.properties
-│
-└── frontend/ # React + TS + Vite
-├── src/
-├── components/
-├── pages/
-└── .env
+expense-tracker
+├── src
+├── frontend
+├── screenshots
+├── pom.xml
+└── README.md
+
 
 ---
 
-## 🔧 Environment Variables
+## ▶️ How to Run the Project Locally
 
-### **Backend (application.properties)**
+### 1. Start the backend
 
-```properties
-spring.datasource.url=jdbc:h2:mem:expensetracker
-spring.h2.console.enabled=true
-
-jwt.secret=your_jwt_secret
-jwt.expiration=86400000
-jwt.refreshExpiration=604800000
-Frontend (.env)
-VITE_API_URL=http://localhost:8080
-▶️ How to Run the Project Locally
-1. Start the backend
-cd backend
-mvn spring-boot:run
+```bash
+cd expense-tracker
+mvnw.cmd spring-boot:run
 
 
 Backend runs at:
@@ -109,7 +93,7 @@ Backend runs at:
 http://localhost:8080
 
 2. Start the frontend
-cd frontend
+cd expense-tracker/frontend
 npm install
 npm run dev
 
@@ -118,63 +102,32 @@ Frontend runs at:
 
 http://localhost:5173
 
-📚 API Overview (Endpoints)
-Auth
-POST /api/auth/register
-POST /api/auth/login
-POST /api/auth/refresh
 
-Transactions
-GET /api/transactions
-POST /api/transactions
-DELETE /api/transactions/{id}
+Windows users must use mvnw.cmd
+Mac/Linux users can use ./mvnw spring-boot:run
 
-Categories
-GET /api/categories
-POST /api/categories
-DELETE /api/categories/{id}
-
-Reports
-GET /api/reports/monthly?month=YYYY-MM
-🧪 Testing
-
-Backend includes unit-level tests (Spring Boot)
-
-Test database automatically created via H2
-
-JWT authentication flow tested
-
-📌 Future Improvements
-
-Export reports as PDF/CSV
-
-Recurring payments automation (cron jobs)
-
-Dark/light theme switch
-
-Mobile-friendly UI improvements
-
-Dockerization for full production environment
-
-PostgreSQL profile for production
-
-🎯 Purpose of the Project
-
-This project was built to practice full-stack development, authentication, REST API architecture, state management, and modern UI design.
-It demonstrates clean architecture, secure backend patterns, responsive frontend design, and production-ready workflows.
 ## 📸 Screenshots
 
-### 🔐 Login  
-![Login](https://raw.githubusercontent.com/elifbugdayy/expense-tracker/refs/heads/main/Ekran%20g%C3%B6r%C3%BCnt%C3%BCs%C3%BC_7-12-2025_222740_localhost.jpeg)
+### 🔐 Login
+![Login](screenshots/login.png)
 
-### 📝 Register  
-![Register](https://raw.githubusercontent.com/elifbugdayy/expense-tracker/refs/heads/main/Ekran%20g%C3%B6r%C3%BCnt%C3%BCs%C3%BC_7-12-2025_222728_localhost.jpeg)
+### 📊 Dashboard
+![Dashboard](screenshots/dashboard.png)
 
-### 📊 Dashboard  
-![Dashboard](https://raw.githubusercontent.com/elifbugdayy/expense-tracker/refs/heads/main/Ekran%20g%C3%B6r%C3%BCnt%C3%BCs%C3%BC_7-12-2025_22268_localhost.jpeg)
+### 💵 Transactions
+![Transactions](screenshots/transactions.png)
 
-### 📂 Categories  
-![Categories](https://raw.githubusercontent.com/elifbugdayy/expense-tracker/refs/heads/main/Ekran%20g%C3%B6r%C3%BCnt%C3%BCs%C3%BC_7-12-2025_222755_localhost.jpeg)
+### 🗂 Categories
+![Categories](screenshots/categories.png)
 
-### 💵 Transactions  
-![Transactions](https://raw.githubusercontent.com/elifbugdayy/expense-tracker/refs/heads/main/Ekran%20g%C3%B6r%C3%BCnt%C3%BCs%C3%BC_7-12-2025_222716_localhost.jpeg)
+### 📈 Reports
+![Reports](screenshots/reports.png)
+
+### 🔁 Recurring Payments
+![Recurring](screenshots/recurring.png)
+
+
+This project was built to practice full-stack development using real-world patterns
+such as authentication, REST API design, state management, and data visualization.
+
+It demonstrates clean architecture, secure backend practices, and a modern UI.
