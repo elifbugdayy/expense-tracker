@@ -130,28 +130,29 @@ GET /api/reports/monthly?month=YYYY-MM
 ## 📸 Screenshots
 
 ### 🔐 Login
-![Login](screenshots/login.png)  
-Link: [screenshots/login.png](screenshots/login.png)
+![Login](https://raw.githubusercontent.com/elifbugdayy/expense-tracker/main/screenshots/login.png)  
+Link: https://raw.githubusercontent.com/elifbugdayy/expense-tracker/main/screenshots/login.png
 
 ### 📊 Dashboard
-![Dashboard](screenshots/dashboard.png)  
-Link: [screenshots/dashboard.png](screenshots/dashboard.png)
+![Dashboard](https://raw.githubusercontent.com/elifbugdayy/expense-tracker/main/screenshots/dashboard.png)  
+Link: https://raw.githubusercontent.com/elifbugdayy/expense-tracker/main/screenshots/dashboard.png
 
 ### 💵 Transactions
-![Transactions](screenshots/transactions.png)  
-Link: [screenshots/transactions.png](screenshots/transactions.png)
+![Transactions](https://raw.githubusercontent.com/elifbugdayy/expense-tracker/main/screenshots/transactions.png)  
+Link: https://raw.githubusercontent.com/elifbugdayy/expense-tracker/main/screenshots/transactions.png
 
 ### 🗂 Categories
-![Categories](screenshots/categories.png)  
-Link: [screenshots/categories.png](screenshots/categories.png)
+![Categories](https://raw.githubusercontent.com/elifbugdayy/expense-tracker/main/screenshots/categories.png)  
+Link: https://raw.githubusercontent.com/elifbugdayy/expense-tracker/main/screenshots/categories.png
 
 ### 📈 Reports
-![Reports](screenshots/reports.png)  
-Link: [screenshots/reports.png](screenshots/reports.png)
+![Reports](https://raw.githubusercontent.com/elifbugdayy/expense-tracker/main/screenshots/reports.png)  
+Link: https://raw.githubusercontent.com/elifbugdayy/expense-tracker/main/screenshots/reports.png
 
 ### 🔁 Recurring Payments
-![Recurring](screenshots/recurring.png)  
-Link: [screenshots/recurring.png](screenshots/recurring.png)
+![Recurring](https://raw.githubusercontent.com/elifbugdayy/expense-tracker/main/screenshots/recurring.png)  
+Link: https://raw.githubusercontent.com/elifbugdayy/expense-tracker/main/screenshots/recurring.png
+
 
 
 🧪 Testing
